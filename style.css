@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+#mostruario{
+    padding: 25px;
+    width: 100vw;
+    min-height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.camisa{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    flex-direction: column;
+}
+.camisa img{
+    height: 80%;
+    width: 70%;
+
+}
+.botao-comprar {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    font-weight: bold;
+}
+
+.botao-comprar:hover {
+    background-color: #45a049;
+}
+
+.botao-comprar:active {
+    transform: translateY(2px);
+}
+h1{
+    text-align: center;
+}
+header {
+    background: linear-gradient(135deg, #ffb703 0%,#ffbe0b 50%, #fb8500 100%);
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+ 
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+ 
+.logo img {
+    height: 60px;
+    width: 80px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+ 
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+ 
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.2s ease;
+    font-size: 1.1rem;
+}
+ 
+nav a:hover {
+    color: black;
+    transform: scale(1.05);
+}
+ 
+.search-bar {
+    display: flex;
+    align-items: center;
+    margin-left: 2rem;
+}
+ 
+.search-bar input {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    width: 250px;
+}
+ 
+.search-bar button {
+    padding: 0.5rem 1rem;
+    background-color: #ffd700;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    transition: background-color 0.3s ease;
+}
+ 
+.search-bar button:hover {
+    background-color: #ffb600;
+}
+ 
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+ 
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+ 
+    .search-bar {
+        margin-left: 0;
+        margin-top: 1rem;
+        width: 100%;
+        justify-content: center;
+    }
+ 
+    .search-bar input {
+        width: 70%;
+    }
+}
+
+header::before {
+    content: none;
+}
+footer {
+    background: linear-gradient(135deg, #ffb703 0%, #ffbe0b 50%, #fb8500 100%);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-weight: 600;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+}
+ 
